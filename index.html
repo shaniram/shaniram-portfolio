@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaniram Hemram — English Language Professional, Freelancer &amp; Internet Safety Evaluator</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FAF7F2'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia,serif' font-size='13.5' fill='%231A5C61' letter-spacing='0.5'%3ESH%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Personal portfolio of Shaniram Hemram — M.A. in English (UGB), Internet Safety Evaluator (Trainee, TELUS International AI), Freelance Writer, Transcriptionist, Voice Artist, and Online English Educator from West Bengal, India." />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --ed-paper: #FAF7F2;
+      --ed-paper-alt: #F2ECE2;
+      --ed-paper-deep: #E8E0D2;
+      --ed-ink: #1B1917;
+      --ed-ink-soft: #433E39;
+      --ed-ink-muted: #696259;
+      --ed-rule: #DBD2C4;
+      --ed-rule-strong: #C2B6A3;
+      /* Deep archival teal echoing Shaniram's resume palette on warm paper (WCAG AA ~7.5:1) */
+      --ed-accent: #1A5C61;
+      --ed-accent-hover: #13464A;
+      --ed-accent-soft: rgba(26, 92, 97, 0.08);
+      --ed-ochre: #9A6B30;
+      --ed-terracotta: #8A4335;
+      --ed-slate: #3F5160;
+      --ed-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+      --ed-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --ed-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--ed-paper);
+      color: var(--ed-ink);
+      font-family: var(--ed-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--ed-paper);
+      color: var(--ed-ink);
+      line-height: 1.6;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Subtle archival paper grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 60;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 180px 180px;
+    }
+
+    .font-serif-ed { font-family: var(--ed-serif); }
+    .font-sans-ed { font-family: var(--ed-sans); }
+    .font-mono-ed {
+      font-family: var(--ed-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ed-container {
+      width: 100%;
+      max-width: 1160px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+    @media (min-width: 640px) {
+      .ed-container { padding-left: 2rem; padding-right: 2rem; }
+    }
+    @media (min-width: 1024px) {
+      .ed-container { padding-left: 3rem; padding-right: 3rem; }
+    }
+
+    .ed-rule-top { border-top: 1px solid var(--ed-rule); }
+    .ed-rule-bottom { border-bottom: 1px solid var(--ed-rule); }
+
+    /* Sticky header */
+    #site-header {
+      background-color: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid transparent;
+      transition: border-color 220ms ease;
+    }
+    #site-header.is-scrolled {
+      border-bottom-color: var(--ed-rule);
+    }
+
+    /* Navigation links */
+    .nav-link {
+      position: relative;
+      color: var(--ed-ink-soft);
+      font-size: 0.875rem;
+      letter-spacing: 0.01em;
+      padding-bottom: 2px;
+      transition: color 180ms ease;
+      white-space: nowrap;
+    }
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--ed-ink);
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 1.5px;
+      background-color: var(--ed-accent);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    /* Underlined editorial text link */
+    .ed-link {
+      color: var(--ed-ink);
+      text-decoration: underline;
+      text-decoration-color: var(--ed-rule-strong);
+      text-underline-offset: 4px;
+      text-decoration-thickness: 1px;
+      transition: color 180ms ease, text-decoration-color 180ms ease;
+    }
+    .ed-link:hover {
+      color: var(--ed-accent);
+      text-decoration-color: var(--ed-accent);
+    }
+
+    /* Portrait harmonization frame */
+    .portrait-frame {
+      background-color: var(--ed-paper-alt);
+      border: 1px solid var(--ed-rule);
+      padding: 0.625rem;
+    }
+    .portrait-img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 199 / 236;
+      object-fit: cover;
+      object-position: center top;
+      filter: contrast(1.03) saturate(0.88);
+    }
+
+    /* Filter tabs */
+    .filter-tab {
+      position: relative;
+      font-size: 0.875rem;
+      color: var(--ed-ink-muted);
+      padding: 0.5rem 0;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      transition: color 180ms ease;
+      white-space: nowrap;
+    }
+    .filter-tab:hover { color: var(--ed-ink); }
+    .filter-tab.is-active {
+      color: var(--ed-ink);
+      font-weight: 500;
+    }
+    .filter-tab.is-active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background-color: var(--ed-accent);
+    }
+
+    /* View toggle */
+    .view-btn {
+      font-size: 0.8125rem;
+      padding: 0.3rem 0.65rem;
+      border: 1px solid transparent;
+      color: var(--ed-ink-muted);
+      background: transparent;
+      cursor: pointer;
+      transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+      border-radius: 2px;
+    }
+    .view-btn:hover { color: var(--ed-ink); }
+    .view-btn.is-active {
+      color: var(--ed-ink);
+      background-color: var(--ed-paper-alt);
+      border-color: var(--ed-rule);
+    }
+
+    /* Work cards (flush footer baseline alignment) */
+    .work-card {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      height: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      width: 100%;
+    }
+    .work-plate {
+      overflow: hidden;
+      background-color: var(--ed-paper-alt);
+      border: 1px solid var(--ed-rule);
+      transition: border-color 240ms ease;
+    }
+    .work-plate svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      transition: transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .work-card:hover .work-plate { border-color: var(--ed-rule-strong); }
+    .work-card:hover .work-plate svg { transform: scale(1.03); }
+    .work-card-title { transition: color 180ms ease; }
+    .work-card:hover .work-card-title { color: var(--ed-accent); }
+    .work-arrow {
+      display: inline-block;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .work-card:hover .work-arrow,
+    .work-row:hover .work-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Index row hover */
+    .work-row {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--ed-rule);
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 180ms ease;
+    }
+    .work-row:hover { background-color: rgba(242, 236, 226, 0.6); }
+    .work-row-title { transition: color 180ms ease; }
+    .work-row:hover .work-row-title { color: var(--ed-accent); }
+
+    /* Accordion rows */
+    .exp-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 280ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .exp-item.is-open .exp-content { grid-template-rows: 1fr; }
+    .exp-content-inner { overflow: hidden; }
+    .exp-plus {
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms ease;
+    }
+    .exp-item.is-open .exp-plus {
+      transform: rotate(45deg);
+      color: var(--ed-accent);
+    }
+
+    /* Editorial drop cap */
+    .drop-cap::first-letter {
+      font-family: var(--ed-serif);
+      float: left;
+      font-size: 3.5rem;
+      line-height: 0.82;
+      padding-right: 0.55rem;
+      padding-top: 0.22rem;
+      color: var(--ed-accent);
+      font-weight: 500;
+    }
+
+    /* Reader Modal — bounded flex column with opaque non-scrolling header */
+    #work-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(27, 25, 23, 0.44);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      overflow: hidden;
+      padding: 1rem 0.75rem;
+      opacity: 0;
+      transition: opacity 220ms ease;
+    }
+    @media (min-width: 640px) {
+      #work-modal { padding: 2rem 1.5rem; }
+    }
+    #work-modal.is-open {
+      display: flex;
+      opacity: 1;
+    }
+    #work-modal-panel {
+      width: 100%;
+      max-width: 780px;
+      max-height: calc(100vh - 2rem);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background-color: var(--ed-paper);
+      border: 1px solid var(--ed-rule-strong);
+      box-shadow: 0 28px 70px rgba(27, 25, 23, 0.18);
+      transform: translateY(14px);
+      transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+    }
+    @media (min-width: 640px) {
+      #work-modal-panel { max-height: calc(100vh - 4rem); }
+    }
+    #work-modal.is-open #work-modal-panel { transform: translateY(0); }
+
+    /* Form controls */
+    .ed-input {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--ed-rule-strong);
+      padding: 0.65rem 0;
+      font-family: var(--ed-sans);
+      font-size: 0.9375rem;
+      color: var(--ed-ink);
+      border-radius: 0;
+      transition: border-color 180ms ease;
+    }
+    .ed-input::placeholder { color: #8A8277; }
+    .ed-input:focus {
+      outline: none;
+      border-bottom-color: var(--ed-accent);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--ed-accent);
+      outline-offset: 3px;
+    }
+
+    /* Subtle reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1), transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Print styling for Resume / CV */
+    @media print {
+      body::before, #site-header, #mobile-menu, #contact-form-wrap, #site-footer, #work-filters-bar, #work-modal, #toast, #hero-cta-row, #cv-print-btn {
+        display: none !important;
+      }
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .exp-content {
+        grid-template-rows: 1fr !important;
+      }
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translate(-50%, 16px);
+      background-color: var(--ed-ink);
+      color: var(--ed-paper);
+      padding: 0.65rem 1.15rem;
+      font-size: 0.8125rem;
+      letter-spacing: 0.01em;
+      z-index: 70;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms ease, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 10px 28px rgba(27, 25, 23, 0.2);
+    }
+    #toast.is-shown {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .excerpt-clamp {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    @keyframes fadeUpSoft {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-enter { animation: fadeUpSoft 640ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .hero-enter-delay-1 { animation-delay: 70ms; }
+    .hero-enter-delay-2 { animation-delay: 140ms; }
+    .hero-enter-delay-3 { animation-delay: 210ms; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header id="site-header" class="sticky top-0 z-40">
+    <div class="ed-container h-16 flex items-center justify-between gap-4">
+      <a href="#top" id="brand-link" class="font-serif-ed text-[1.125rem] tracking-[-0.015em] text-[#1B1917] hover:text-[#1A5C61] transition-colors whitespace-nowrap">
+        Shaniram Hemram
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="md:hidden p-2 -mr-2 text-[#1B1917] hover:text-[#1A5C61] transition-colors"
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square">
+          <line x1="3" y1="6.5" x2="17" y2="6.5" />
+          <line x1="3" y1="13.5" x2="17" y2="13.5" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[#DBD2C4] bg-[#FAF7F2]">
+      <div class="ed-container py-4 flex flex-col gap-3">
+        <a href="#work" class="mobile-nav-link text-sm py-1 text-[#433E39] hover:text-[#1A5C61]">Work</a>
+        <a href="#about" class="mobile-nav-link text-sm py-1 text-[#433E39] hover:text-[#1A5C61]">About</a>
+        <a href="#experience" class="mobile-nav-link text-sm py-1 text-[#433E39] hover:text-[#1A5C61]">Experience</a>
+        <a href="#credentials" class="mobile-nav-link text-sm py-1 text-[#433E39] hover:text-[#1A5C61]">Credentials</a>
+        <a href="#contact" class="mobile-nav-link text-sm py-1 text-[#433E39] hover:text-[#1A5C61]">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="pt-9 pb-16 sm:pt-12 sm:pb-20 lg:pt-14 lg:pb-24">
+      <div class="ed-container">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left Narrative Column -->
+          <div class="lg:col-span-8">
+            <p id="hero-kicker" class="hero-enter font-mono-ed text-xs uppercase tracking-[0.11em] text-[#696259] mb-4">
+              English Language Professional &middot; Freelancer &middot; Internet Safety Evaluator
+            </p>
+
+            <h1 id="hero-headline" class="hero-enter hero-enter-delay-1 font-serif-ed text-[clamp(2.35rem,4.6vw,3.9rem)] leading-[1.08] tracking-[-0.026em] font-normal text-[#1B1917] max-w-[16ch]">
+              Clarity in language, care in digital quality.
+            </h1>
+
+            <p id="hero-lead" class="hero-enter hero-enter-delay-2 mt-5 text-[1.03rem] sm:text-[1.09rem] leading-[1.68] text-[#433E39] max-w-[56ch]">
+              I am Shaniram Hemram—an M.A. in English from the University of Gour Banga (UGB), experienced in internet safety evaluation, freelance writing, transcription, voice recording, and online English teaching. Certified in ADCA and Telephone Etiquette.
+            </p>
+
+            <div id="hero-cta-row" class="hero-enter hero-enter-delay-3 mt-7 flex flex-wrap items-center gap-x-7 gap-y-4">
+              <a
+                href="#work"
+                id="hero-cta-work"
+                class="inline-flex items-center gap-2.5 px-5 py-2.5 bg-[#1A5C61] text-[#FAF7F2] text-sm tracking-[0.01em] hover:bg-[#13464A] transition-colors"
+              >
+                <span>Explore work &amp; services</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="#contact" class="ed-link text-sm">Get in touch</a>
+              <button
+                type="button"
+                id="hero-print-cv"
+                class="ed-link text-sm bg-transparent border-0 p-0 cursor-pointer"
+              >
+                Print / Save Resume
+              </button>
+            </div>
+
+            <!-- Quiet credential strip mirroring resume header -->
+            <p id="hero-creds-line" class="hero-enter hero-enter-delay-3 mt-8 pt-5 border-t border-[#DBD2C4] font-mono-ed text-xs tracking-[0.04em] text-[#696259]">
+              M.A. in English &bull; UGB &nbsp;&vert;&nbsp; ADCA Certified &nbsp;&vert;&nbsp; Telephone Etiquette Certified
+            </p>
+          </div>
+
+          <!-- Right Portrait & At-a-Glance Ledger -->
+          <aside class="lg:col-span-4 hero-enter hero-enter-delay-2">
+            <div class="flex flex-col sm:flex-row lg:flex-col gap-6 sm:items-center lg:items-stretch">
+              <figure class="m-0 w-[184px] sm:w-[176px] lg:w-[208px] shrink-0">
+                <div class="portrait-frame">
+                  <img
+                    id="hero-portrait"
+                    src="data:image/jpeg;base64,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"
+                    alt="Portrait of Shaniram Hemram"
+                    class="portrait-img"
+                    width="199"
+                    height="236"
+                  />
+                </div>
+                <figcaption class="mt-2 text-xs text-[#696259] font-mono-ed flex items-center justify-between gap-2">
+                  <span>Shaniram Hemram</span>
+                  <span>WB, India</span>
+                </figcaption>
+              </figure>
+
+              <dl id="hero-snapshot" class="flex-1 border-t border-[#DBD2C4] divide-y divide-[#DBD2C4] text-sm m-0"></dl>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 — Practice & Capabilities Showcase -->
+    <section id="work" class="ed-rule-top py-20 sm:py-24">
+      <div class="ed-container">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-2.5">01 &mdash; Work &amp; Practice</p>
+            <h2 class="font-serif-ed text-[clamp(1.85rem,3.4vw,2.6rem)] leading-[1.12] tracking-[-0.022em] font-normal">
+              Services, focus areas &amp; craft
+            </h2>
+          </div>
+          <p class="text-sm text-[#696259] max-w-[36ch]">
+            Select any area to inspect the scope, tools, and approach&mdash;or request tailored samples via email.
+          </p>
+        </div>
+
+        <!-- Filter & View Bar -->
+        <div id="work-filters-bar" class="flex flex-wrap items-center justify-between gap-4 border-b border-[#DBD2C4] pb-0 mb-12 reveal">
+          <div id="category-tabs" role="tablist" aria-label="Filter work areas by category" class="flex items-center gap-6 overflow-x-auto overflow-y-hidden">
+            <!-- Populated via JS -->
+          </div>
+          <div class="flex items-center gap-1 pb-1.5">
+            <button type="button" id="view-gallery-btn" class="view-btn is-active" aria-pressed="true">Gallery</button>
+            <button type="button" id="view-index-btn" class="view-btn" aria-pressed="false">Index</button>
+          </div>
+        </div>
+
+        <!-- Gallery Grid Container -->
+        <div id="work-gallery" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12"></div>
+
+        <!-- Index List Container -->
+        <div id="work-index" class="hidden border-t border-[#DBD2C4]"></div>
+      </div>
+    </section>
+
+    <!-- 02 — About, Skills & Languages -->
+    <section id="about" class="ed-rule-top py-20 sm:py-24 bg-[#F2ECE2]/65">
+      <div class="ed-container">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          <!-- Left Professional Summary & Languages -->
+          <div class="lg:col-span-6 reveal">
+            <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-2.5">02 &mdash; About</p>
+            <h2 class="font-serif-ed text-[clamp(1.85rem,3.4vw,2.6rem)] leading-[1.12] tracking-[-0.022em] font-normal mb-7">
+              Language discipline meets digital literacy.
+            </h2>
+
+            <div id="about-paragraphs" class="space-y-5 text-[1rem] leading-[1.75] text-[#433E39] max-w-[56ch]"></div>
+
+            <blockquote id="about-quote" class="mt-9 pl-5 border-l-2 border-[#1A5C61] font-serif-ed italic text-[1.28rem] leading-[1.45] text-[#1B1917] max-w-[44ch]"></blockquote>
+
+            <!-- Languages Ledger -->
+            <div class="mt-12">
+              <h3 class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] pb-2.5 border-b border-[#DBD2C4]">
+                Languages
+              </h3>
+              <dl id="languages-list" class="divide-y divide-[#DBD2C4] m-0"></dl>
+            </div>
+          </div>
+
+          <!-- Right Skills Matrix (3 exact resume groups) -->
+          <div class="lg:col-span-6 reveal">
+            <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-2.5">Core Competencies</p>
+            <h3 class="font-serif-ed text-[1.7rem] leading-[1.2] tracking-[-0.018em] font-normal mb-7">
+              Skills across language, tech &amp; teaching
+            </h3>
+            <div id="skills-groups" class="space-y-8"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Work Experience & Education -->
+    <section id="experience" class="ed-rule-top py-20 sm:py-24">
+      <div class="ed-container">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-2.5">03 &mdash; Experience &amp; Education</p>
+            <h2 class="font-serif-ed text-[clamp(1.85rem,3.4vw,2.6rem)] leading-[1.12] tracking-[-0.022em] font-normal">
+              Background &amp; academic record
+            </h2>
+          </div>
+          <button
+            type="button"
+            id="cv-print-btn"
+            class="ed-link text-sm bg-transparent border-0 p-0 cursor-pointer self-start sm:self-auto"
+          >
+            Print / Save as PDF &rarr;
+          </button>
+        </div>
+
+        <!-- Work Experience Subsection -->
+        <div class="mb-14 reveal">
+          <h3 class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#1A5C61] pb-3 border-b border-[#DBD2C4]">
+            Work Experience
+          </h3>
+          <div id="experience-list"></div>
+        </div>
+
+        <!-- Education Subsection -->
+        <div class="reveal">
+          <h3 class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#1A5C61] pb-3 border-b border-[#DBD2C4]">
+            Education
+          </h3>
+          <div id="education-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — Certifications & Courses -->
+    <section id="credentials" class="ed-rule-top py-20 sm:py-24 bg-[#F2ECE2]/55">
+      <div class="ed-container">
+        <div class="mb-10 reveal">
+          <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-2.5">04 &mdash; Certifications &amp; Courses</p>
+          <h2 class="font-serif-ed text-[clamp(1.85rem,3.4vw,2.5rem)] leading-[1.12] tracking-[-0.022em] font-normal">
+            Verified training &amp; coursework
+          </h2>
+        </div>
+
+        <div id="certifications-grid" class="grid grid-cols-1 md:grid-cols-2 border-t border-l border-[#DBD2C4] reveal"></div>
+      </div>
+    </section>
+
+    <!-- 05 — Contact & Correspondence -->
+    <section id="contact" class="ed-rule-top py-20 sm:py-24 bg-[#F2ECE2]">
+      <div class="ed-container">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          <div class="lg:col-span-5 reveal">
+            <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-2.5">05 &mdash; Contact</p>
+            <h2 class="font-serif-ed text-[clamp(1.85rem,3.4vw,2.6rem)] leading-[1.12] tracking-[-0.022em] font-normal mb-5">
+              Start a conversation.
+            </h2>
+            <p class="text-[0.98rem] leading-[1.7] text-[#433E39] max-w-[40ch] mb-8">
+              Available for remote internet safety evaluation, freelance content writing, transcription, voice recording, and online English teaching opportunities.
+            </p>
+
+            <div class="space-y-6">
+              <div>
+                <p class="font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">Email</p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a id="contact-email-link" href="mailto:shaniramhemram8969@gmail.com" class="font-serif-ed text-[1.18rem] text-[#1B1917] ed-link break-all">
+                    shaniramhemram8969@gmail.com
+                  </a>
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    class="text-xs font-mono-ed uppercase tracking-[0.08em] px-2.5 py-1 border border-[#C2B6A3] text-[#433E39] hover:border-[#1A5C61] hover:text-[#1A5C61] bg-transparent cursor-pointer transition-colors"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">Phone</p>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a id="contact-phone-link" href="tel:+917679758299" class="font-serif-ed text-[1.18rem] text-[#1B1917] ed-link">
+                    +91 7679758299
+                  </a>
+                  <button
+                    type="button"
+                    id="copy-phone-btn"
+                    class="text-xs font-mono-ed uppercase tracking-[0.08em] px-2.5 py-1 border border-[#C2B6A3] text-[#433E39] hover:border-[#1A5C61] hover:text-[#1A5C61] bg-transparent cursor-pointer transition-colors"
+                  >
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">Address</p>
+                <div class="flex flex-col items-start gap-2">
+                  <p id="contact-address" class="text-sm leading-[1.6] text-[#433E39] m-0 max-w-[34ch]">
+                    Aiho, Joyhat, Ithahar, Uttar Dinajpur, West Bengal &mdash; 733128
+                  </p>
+                  <button
+                    type="button"
+                    id="copy-address-btn"
+                    class="text-xs font-mono-ed uppercase tracking-[0.08em] px-2.5 py-1 border border-[#C2B6A3] text-[#433E39] hover:border-[#1A5C61] hover:text-[#1A5C61] bg-transparent cursor-pointer transition-colors"
+                  >
+                    Copy Address
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div id="contact-form-wrap" class="lg:col-span-7 reveal">
+            <form id="contact-form" class="space-y-6" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="contact-name" class="block font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">
+                    Name
+                  </label>
+                  <input id="contact-name" name="name" type="text" required placeholder="Your name" class="ed-input" />
+                </div>
+                <div>
+                  <label for="contact-email" class="block font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">
+                    Email
+                  </label>
+                  <input id="contact-email" name="email" type="email" required placeholder="you@example.com" class="ed-input" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-topic" class="block font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">
+                  Inquiry Type
+                </label>
+                <select id="contact-topic" name="topic" class="ed-input cursor-pointer">
+                  <option value="Freelance content writing & copywriting">Freelance content writing &amp; copywriting</option>
+                  <option value="Internet safety evaluation / AI quality role">Internet safety evaluation / AI quality role</option>
+                  <option value="Transcription or voice recording project">Transcription or voice recording project</option>
+                  <option value="Online English teaching / exam coaching">Online English teaching / exam coaching</option>
+                  <option value="General inquiry">General inquiry</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contact-message" class="block font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">
+                  Message
+                </label>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Share a brief outline of the role, project, or timeline..." class="ed-input resize-y"></textarea>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                <button
+                  type="submit"
+                  id="contact-submit-btn"
+                  class="inline-flex items-center gap-2.5 px-6 py-2.5 bg-[#1A5C61] text-[#FAF7F2] text-sm tracking-[0.01em] hover:bg-[#13464A] transition-colors cursor-pointer border-0"
+                >
+                  <span>Prepare email message</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+                <p id="form-feedback" class="text-xs text-[#696259]" role="status" aria-live="polite">
+                  Opens your email app addressed to shaniramhemram8969@gmail.com.
+                </p>
+              </div>
+            </form>
+
+            <div id="form-success" class="hidden border border-[#C2B6A3] bg-[#FAF7F2] p-7 space-y-3" role="status" aria-live="polite">
+              <p class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#1A5C61]">Message ready</p>
+              <h3 class="font-serif-ed text-2xl font-normal text-[#1B1917]">Ready to send to Shaniram.</h3>
+              <p id="form-success-summary" class="text-sm text-[#433E39] leading-[1.65]"></p>
+              <div class="pt-2 flex flex-wrap items-center gap-5">
+                <a id="form-mailto-link" href="mailto:shaniramhemram8969@gmail.com" class="inline-flex items-center gap-2 px-5 py-2 bg-[#1A5C61] text-[#FAF7F2] text-sm hover:bg-[#13464A] transition-colors">
+                  Open in email app &rarr;
+                </a>
+                <button
+                  type="button"
+                  id="form-reset-btn"
+                  class="ed-link text-sm bg-transparent border-0 p-0 cursor-pointer"
+                >
+                  Write another message
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Colophon Footer -->
+  <footer id="site-footer" class="ed-rule-top py-8 bg-[#FAF7F2]">
+    <div class="ed-container flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#696259] font-mono-ed">
+      <p id="footer-copy">&copy; 2026 Shaniram Hemram</p>
+      <p>Aiho, Uttar Dinajpur, West Bengal &mdash; 733128</p>
+      <a href="#top" class="hover:text-[#1A5C61] transition-colors">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Interactive Practice / Work Detail Modal -->
+  <div id="work-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div id="work-modal-panel">
+      <!-- Opaque non-scrolling header -->
+      <div class="shrink-0 flex items-center justify-between gap-4 px-6 sm:px-10 py-4 bg-[#FAF7F2] border-b border-[#DBD2C4]">
+        <p id="modal-breadcrumb" class="font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] truncate"></p>
+        <button
+          type="button"
+          id="modal-close-btn"
+          aria-label="Close detail view"
+          class="flex items-center gap-1.5 text-xs font-mono-ed uppercase tracking-[0.08em] text-[#433E39] hover:text-[#1A5C61] bg-transparent border-0 p-1 cursor-pointer transition-colors"
+        >
+          <span>Close</span>
+          <span aria-hidden="true" class="text-base leading-none">&times;</span>
+        </button>
+      </div>
+
+      <!-- Scrollable body -->
+      <article id="work-modal-scroll" class="flex-1 overflow-y-auto px-6 sm:px-10 py-8 sm:py-10">
+        <header class="mb-8">
+          <h2 id="modal-title" class="font-serif-ed text-[clamp(1.8rem,3.5vw,2.5rem)] leading-[1.12] tracking-[-0.022em] font-normal text-[#1B1917] mb-4"></h2>
+          <p id="modal-standfirst" class="text-[1.05rem] leading-[1.62] text-[#433E39] max-w-[58ch]"></p>
+          <dl id="modal-meta" class="mt-7 pt-5 border-t border-b border-[#DBD2C4] pb-5 grid grid-cols-2 sm:grid-cols-4 gap-5 text-xs m-0"></dl>
+        </header>
+
+        <div id="modal-plate" class="mb-8 border border-[#DBD2C4] bg-[#F2ECE2] aspect-[16/9] overflow-hidden"></div>
+
+        <div id="modal-body" class="space-y-5 text-[1rem] leading-[1.78] text-[#292524] max-w-[64ch]"></div>
+
+        <div class="mt-9 pt-7 border-t border-[#DBD2C4]">
+          <h3 class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#696259] mb-4">Key Capabilities &amp; Approach</h3>
+          <ol id="modal-takeaways" class="space-y-3 text-[0.95rem] leading-[1.65] text-[#433E39] list-none p-0 m-0"></ol>
+        </div>
+
+        <div class="mt-9 p-5 bg-[#F2ECE2] border border-[#DBD2C4] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p class="font-mono-ed text-xs uppercase tracking-[0.1em] text-[#696259] mb-1">Work Samples &amp; Inquiries</p>
+            <p class="text-xs leading-[1.6] text-[#433E39] m-0">
+              Relevant writing samples, transcripts, or voice recordings are available on request.
+            </p>
+          </div>
+          <a
+            id="modal-request-link"
+            href="mailto:shaniramhemram8969@gmail.com"
+            class="shrink-0 inline-flex items-center gap-1.5 text-xs font-mono-ed uppercase tracking-[0.08em] px-3.5 py-2 bg-[#1A5C61] text-[#FAF7F2] hover:bg-[#13464A] transition-colors whitespace-nowrap"
+          >
+            Request sample &rarr;
+          </a>
+        </div>
+
+        <div class="mt-9 pt-6 border-t border-[#DBD2C4] flex items-center justify-between gap-4 text-sm">
+          <button type="button" id="modal-prev-btn" class="ed-link bg-transparent border-0 p-0 cursor-pointer text-left max-w-[46%] truncate">
+            &larr; Previous
+          </button>
+          <button type="button" id="modal-next-btn" class="ed-link bg-transparent border-0 p-0 cursor-pointer text-right max-w-[46%] truncate">
+            Next &rarr;
+          </button>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const PORTFOLIO_DATA = {
+      profile: {
+        name: "Shaniram Hemram",
+        roleLine: "English Language Professional · Freelancer · Internet Safety Evaluator",
+        credsLine: "M.A. in English • UGB  |  ADCA Certified  |  Telephone Etiquette Certified",
+        headline: "Clarity in language, care in digital quality.",
+        lead: "I am Shaniram Hemram—an M.A. in English from the University of Gour Banga (UGB), experienced in internet safety evaluation, freelance writing, transcription, voice recording, and online English teaching. Certified in ADCA and Telephone Etiquette.",
+        email: "shaniramhemram8969@gmail.com",
+        phone: "+91 7679758299",
+        phoneHref: "tel:+917679758299",
+        address: "Aiho, Joyhat, Ithahar, Uttar Dinajpur, West Bengal — 733128",
+        shortLocation: "WB, India",
+        year: "2026"
+      },
+      snapshot: [
+        { label: "Degree", value: "M.A. in English (UGB)" },
+        { label: "Focus", value: "Remote · Freelance · Education" },
+        { label: "Languages", value: "English, Bengali, Hindi, Santali" }
+      ],
+      about: {
+        paragraphs: [
+          "A dedicated and articulate English language professional with a Master's degree in English from the University of Gour Banga (UGB). Experienced in internet safety evaluation, freelance content creation, transcription, voice recording, and online English teaching.",
+          "Certified in Advanced Diploma in Computer Applications (ADCA) and Telephone Etiquette, bringing together strong technical proficiency and clear, courteous professional communication.",
+          "Passionate about education, digital literacy, and quality content development—combining analytical care from Honours-level literary studies with practical remote execution."
+        ],
+        quote: "Passionate about education, digital literacy, and quality content development."
+      },
+      languages: [
+        { name: "English", level: "Fluent — Reading, Writing, Speaking" },
+        { name: "Bengali", level: "Native Proficiency" },
+        { name: "Hindi", level: "Native — Reading, Writing, Speaking" },
+        { name: "Santali", level: "Fluent — Speaking" }
+      ],
+      skillsGroups: [
+        {
+          title: "Language & Communication",
+          items: [
+            "English (Fluent — Written & Spoken)",
+            "Bengali (Native)",
+            "Professional Communication",
+            "Content Writing & Copywriting"
+          ]
+        },
+        {
+          title: "Technical Skills",
+          items: [
+            "MS Office (Word, Excel, PowerPoint)",
+            "Internet & Web Tools",
+            "DTP & Tally (ADCA)",
+            "Online Teaching Platforms",
+            "Raterhub"
+          ]
+        },
+        {
+          title: "Teaching & Research",
+          items: [
+            "English Language Teaching (ELT)",
+            "Curriculum & Worksheet Design",
+            "Competitive Exam Coaching",
+            "Internet Safety Evaluation"
+          ]
+        }
+      ],
+      works: [
+        {
+          id: "internet-safety",
+          title: "Internet Safety Evaluation & AI Quality",
+          category: "Quality & AI",
+          status: "Recent · Remote",
+          context: "TELUS International AI",
+          focus: "Policy & Data QA",
+          plateType: "safety",
+          summary: "Evaluating online content for safety, accuracy, and policy compliance via TIAI Academy and Raterhub to support reliable AI training data.",
+          body: [
+            "As an Internet Safety Evaluator (Trainee) with TELUS International AI (TIAI Academy), work centers on examining digital content carefully against accuracy, safety, and policy guidelines.",
+            "Every evaluation applies structured analytical reasoning alongside strong English reading comprehension to identify potentially harmful, inaccurate, or misleading online information.",
+            "This disciplined review process directly supports AI training data quality assurance—helping automated systems stay grounded in trustworthy human judgment."
+          ],
+          takeaways: [
+            "Systematic assessment of online content for safety, accuracy, and policy compliance.",
+            "Hands-on familiarity with Raterhub evaluation workflows and digital content guidelines.",
+            "Language-first analytical review to flag harmful or misleading material accurately."
+          ]
+        },
+        {
+          id: "content-writing",
+          title: "Educational & Motivational Writing",
+          category: "Writing",
+          status: "Ongoing · Remote",
+          context: "Self-Employed",
+          focus: "Content & Copy",
+          plateType: "writing",
+          summary: "Clear, articulate written content created for educational, motivational, and informational audiences across freelance client platforms.",
+          body: [
+            "Through ongoing freelance work, I produce structured written content designed to inform, educate, and encourage readers with clarity and natural tone.",
+            "Rooted in Honours-level English studies, my writing process emphasizes careful grammar, logical flow, readable phrasing, and faithful adherence to each client's purpose and audience.",
+            "Whether drafting explanatory articles, motivational copy, or educational guides, the goal is dependable quality delivered cleanly on schedule."
+          ],
+          takeaways: [
+            "High-quality educational, motivational, and informational writing across formats.",
+            "Strong editorial command of written English backed by an M.A. in English (UGB).",
+            "Clear client communication honed through Telephone Etiquette certification."
+          ]
+        },
+        {
+          id: "transcription",
+          title: "Transcription & Linguistic Accuracy",
+          category: "Audio",
+          status: "Ongoing · Remote",
+          context: "Self-Employed",
+          focus: "Audio to Text",
+          plateType: "audio",
+          summary: "Accurate audio transcription delivered with close attention to linguistic nuance, clean formatting, and quick turnaround times.",
+          body: [
+            "Accurate transcription demands both patient listening and strong command of written language. I provide clean, well-punctuated transcripts tailored to each client's formatting standards.",
+            "Fluency across English, Bengali, Hindi, and spoken Santali supports careful comprehension of varied regional phrasing, accents, and subject matter.",
+            "Combined with strong MS Office proficiency (Word, Excel, PowerPoint), deliverables arrive ready for publication, review, or archival use."
+          ],
+          takeaways: [
+            "Detail-oriented transcription with consistent punctuation and quick turnaround.",
+            "Multilingual ear across English (fluent), Bengali (native), Hindi (native), and Santali (spoken).",
+            "Reliable digital formatting powered by ADCA computer application training."
+          ]
+        },
+        {
+          id: "voice-recording",
+          title: "Voice Recording & Narration",
+          category: "Audio",
+          status: "Ongoing · Remote",
+          context: "Self-Employed",
+          focus: "Voice Artist",
+          plateType: "voice",
+          summary: "Clear, articulate voice recording services for educational lessons, motivational scripts, and informational client projects.",
+          body: [
+            "Alongside writing and transcription, I offer remote voice recording services across freelance platforms for projects that call for steady pacing and clear pronunciation.",
+            "Training in Telephone Etiquette reinforces calm vocal tone, polite cadence, and listener-friendly delivery—well suited to instructional and informational narration.",
+            "Scripts can be delivered in clear English as well as Hindi or Bengali depending on audience requirements."
+          ],
+          takeaways: [
+            "Articulate narration suited for educational, motivational, and informational recordings.",
+            "Disciplined vocal tone informed by professional communication and call-handling training.",
+            "Integrated scripting-plus-voice workflow for faster end-to-end production."
+          ]
+        },
+        {
+          id: "youtube-scripts",
+          title: "Scripts for Education & YouTube",
+          category: "Writing",
+          status: "Course Focus",
+          context: "Content Creation Track",
+          focus: "Scripts & Exam Prep",
+          plateType: "scripts",
+          summary: "Structured scripts for educational channels, motivational storytelling, and exam-focused video content built for learner retention.",
+          body: [
+            "Drawing on specialized coursework in Content Creation for Education & YouTube, I plan and write scripts structured specifically for spoken clarity and viewer engagement.",
+            "Focus areas include motivational narration, accessible topic explainers, and competitive exam preparation material organized so learners can follow key takeaways easily.",
+            "Because scripts are drafted with spoken delivery in mind, they transition smoothly into voiceover, classroom walkthroughs, or slide-assisted online lessons."
+          ],
+          takeaways: [
+            "Dedicated coursework in scripts, motivational writing, and exam-oriented content.",
+            "Learner-first pacing designed to hold attention without unnecessary jargon.",
+            "DTP and PowerPoint skills (ADCA) support companion visuals and handouts."
+          ]
+        },
+        {
+          id: "english-teaching",
+          title: "English Language Teaching & Coaching",
+          category: "Education",
+          status: "Academic & Remote",
+          context: "M.A. English · UGB",
+          focus: "ELT & Worksheets",
+          plateType: "teaching",
+          summary: "Online English Language Teaching (ELT), curriculum and worksheet design, and structured coaching for competitive exam preparation.",
+          body: [
+            "With both a Bachelor's degree in English Honours and an M.A. in English from the University of Gour Banga (UGB), my academic foundation spans critical analysis, linguistics, and literary studies.",
+            "I apply this grounding to online English teaching—breaking down grammar, comprehension, and writing mechanics into clear, confidence-building lessons.",
+            "Support extends to designing structured worksheets, learning materials, and targeted guidance for students preparing for competitive examinations."
+          ],
+          takeaways: [
+            "Online English Language Teaching (ELT) grounded in Honours-level linguistics.",
+            "Custom curriculum and worksheet design tailored to student comprehension levels.",
+            "Focused preparation support for competitive exams and practical communication."
+          ]
+        }
+      ],
+      experience: [
+        {
+          period: "Recent · Remote",
+          role: "Internet Safety Evaluator (Trainee)",
+          org: "TELUS International AI (TIAI Academy)",
+          summary: "Evaluating digital content quality and policy compliance to support AI training data assurance.",
+          highlights: [
+            "Evaluating online content for safety, accuracy, and policy compliance as part of the Internet Safety Evaluator program.",
+            "Assessing digital content quality and flagging potentially harmful or misleading information.",
+            "Applying analytical and language expertise to support AI training data quality assurance."
+          ]
+        },
+        {
+          period: "Ongoing · Remote",
+          role: "Freelance Writer, Transcriptionist & Voice Artist",
+          org: "Self-Employed",
+          summary: "Providing remote writing, transcription, and voice recording services to clients across freelance platforms.",
+          highlights: [
+            "Providing freelance writing, transcription, and voice recording services to clients across platforms.",
+            "Producing high-quality written content for educational, motivational, and informational purposes.",
+            "Delivering accurate transcription with attention to detail and quick turnaround."
+          ]
+        }
+      ],
+      education: [
+        {
+          period: "Completed",
+          role: "Master of Arts (M.A.) in English",
+          org: "University of Gour Banga (UGB)",
+          summary: "Postgraduate specialization in English language and literature with Honours.",
+          highlights: [
+            "Specialized in English language and literature with Honours.",
+            "Strong academic foundation in critical analysis, linguistics, and literary studies."
+          ]
+        },
+        {
+          period: "Completed",
+          role: "Bachelor's Degree",
+          org: "University of Gour Banga (UGB)",
+          summary: "English Honours undergraduate program.",
+          highlights: [
+            "English Honours undergraduate program."
+          ]
+        }
+      ],
+      certifications: [
+        {
+          index: "01",
+          title: "Advanced Diploma in Computer Applications (ADCA)",
+          detail: "MS Office, Internet, Tally, DTP & more"
+        },
+        {
+          index: "02",
+          title: "Telephone Etiquette Certification",
+          detail: "Professional communication & call handling"
+        },
+        {
+          index: "03",
+          title: "Internet Safety Evaluator Program",
+          detail: "TIAI Academy — TELUS International"
+        },
+        {
+          index: "04",
+          title: "Content Creation for Education & YouTube",
+          detail: "Scripts, motivational & exam content"
+        }
+      ]
+    };
+
+    function renderPlateSVG(type) {
+      const plates = {
+        safety: `
+          <svg viewBox="0 0 400 260" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="260" fill="#ECEAE2"/>
+            <circle cx="200" cy="136" r="82" fill="#1A5C61" fill-opacity="0.1" stroke="#1A5C61" stroke-width="1.1"/>
+            <circle cx="200" cy="136" r="54" fill="#1A5C61" fill-opacity="0.16" stroke="#1A5C61" stroke-width="1.1"/>
+            <path d="M200 72 L244 92 L244 134 C244 166 226 188 200 198 C174 188 156 166 156 134 L156 92 Z" fill="#FAF7F2" stroke="#1A5C61" stroke-width="1.6"/>
+            <path d="M182 135 L195 148 L220 120" fill="none" stroke="#1A5C61" stroke-width="2.2" stroke-linecap="square"/>
+            <line x1="48" y1="136" x2="112" y2="136" stroke="#696259" stroke-width="0.9" stroke-dasharray="3 4"/>
+            <line x1="288" y1="136" x2="352" y2="136" stroke="#696259" stroke-width="0.9" stroke-dasharray="3 4"/>
+            <text x="24" y="32" fill="#696259" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2">FIG. 01 — SAFETY QA</text>
+          </svg>`,
+        writing: `
+          <svg viewBox="0 0 400 260" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="260" fill="#F2ECE2"/>
+            <rect x="64" y="48" width="212" height="168" fill="#FAF7F2" stroke="#C2B6A3" stroke-width="1"/>
+            <rect x="92" y="76" width="76" height="8" fill="#1A5C61"/>
+            <line x1="92" y1="104" x2="246" y2="104" stroke="#1B1917" stroke-width="1.2"/>
+            <line x1="92" y1="122" x2="236" y2="122" stroke="#433E39" stroke-width="1"/>
+            <line x1="92" y1="140" x2="242" y2="140" stroke="#433E39" stroke-width="1"/>
+            <line x1="92" y1="158" x2="210" y2="158" stroke="#696259" stroke-width="0.9"/>
+            <line x1="92" y1="176" x2="226" y2="176" stroke="#696259" stroke-width="0.9"/>
+            <path d="M294 64 L334 64 L334 198 L294 198 Z" fill="#E8E0D2" stroke="#C2B6A3" stroke-width="1"/>
+            <line x1="258" y1="130" x2="314" y2="130" stroke="#8A4335" stroke-width="1.4"/>
+            <circle cx="314" cy="130" r="4.5" fill="#8A4335"/>
+            <text x="24" y="32" fill="#696259" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2">FIG. 02 — PROSE</text>
+          </svg>`,
+        audio: `
+          <svg viewBox="0 0 400 260" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="260" fill="#EFEAE1"/>
+            <line x1="40" y1="134" x2="360" y2="134" stroke="#C2B6A3" stroke-width="1"/>
+            <g stroke="#1A5C61" stroke-width="3" stroke-linecap="round">
+              <line x1="76" y1="120" x2="76" y2="148"/>
+              <line x1="96" y1="106" x2="96" y2="162"/>
+              <line x1="116" y1="116" x2="116" y2="152"/>
+              <line x1="136" y1="88" x2="136" y2="180"/>
+              <line x1="156" y1="102" x2="156" y2="166"/>
+              <line x1="176" y1="74" x2="176" y2="194" stroke="#8A4335"/>
+              <line x1="196" y1="96" x2="196" y2="172"/>
+              <line x1="216" y1="112" x2="216" y2="156"/>
+              <line x1="236" y1="82" x2="236" y2="186"/>
+              <line x1="256" y1="108" x2="256" y2="160"/>
+              <line x1="276" y1="98" x2="276" y2="170"/>
+              <line x1="296" y1="116" x2="296" y2="152"/>
+              <line x1="316" y1="124" x2="316" y2="144"/>
+            </g>
+            <text x="24" y="32" fill="#696259" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2">FIG. 03 — TRANSCRIPT</text>
+          </svg>`,
+        voice: `
+          <svg viewBox="0 0 400 260" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="260" fill="#ECEAE2"/>
+            <circle cx="200" cy="136" r="92" fill="none" stroke="#1A5C61" stroke-opacity="0.28" stroke-width="1"/>
+            <circle cx="200" cy="136" r="64" fill="#9A6B30" fill-opacity="0.1" stroke="#9A6B30" stroke-opacity="0.45" stroke-width="1"/>
+            <circle cx="200" cy="136" r="36" fill="#1A5C61" fill-opacity="0.16" stroke="#1A5C61" stroke-width="1.2"/>
+            <rect x="188" y="106" width="24" height="44" rx="12" fill="#FAF7F2" stroke="#1B1917" stroke-width="1.4"/>
+            <path d="M174 134 A26 26 0 0 0 226 134" fill="none" stroke="#1B1917" stroke-width="1.4"/>
+            <line x1="200" y1="160" x2="200" y2="180" stroke="#1B1917" stroke-width="1.4"/>
+            <line x1="184" y1="180" x2="216" y2="180" stroke="#1B1917" stroke-width="1.4"/>
+            <text x="24" y="32" fill="#696259" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2">FIG. 04 — VOICE</text>
+          </svg>`,
+        scripts: `
+          <svg viewBox="0 0 400 260" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="260" fill="#F0EAE0"/>
+            <rect x="52" y="54" width="296" height="156" fill="#FAF7F2" stroke="#C2B6A3" stroke-width="1"/>
+            <polygon points="182,108 182,156 226,132" fill="#1A5C61"/>
+            <rect x="74" y="76" width="76" height="10" fill="#E8E0D2"/>
+            <line x1="74" y1="184" x2="326" y2="184" stroke="#C2B6A3" stroke-width="1.5"/>
+            <line x1="74" y1="184" x2="212" y2="184" stroke="#8A4335" stroke-width="2"/>
+            <circle cx="212" cy="184" r="4.5" fill="#8A4335"/>
+            <text x="24" y="32" fill="#696259" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2">FIG. 05 — SCRIPTS</text>
+          </svg>`,
+        teaching: `
+          <svg viewBox="0 0 400 260" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="260" fill="#EFEAE2"/>
+            <rect x="74" y="64" width="126" height="142" fill="#FAF7F2" stroke="#1B1917" stroke-width="1.2"/>
+            <rect x="200" y="64" width="126" height="142" fill="#FAF7F2" stroke="#1B1917" stroke-width="1.2"/>
+            <line x1="94" y1="96" x2="180" y2="96" stroke="#1A5C61" stroke-width="2"/>
+            <line x1="94" y1="116" x2="176" y2="116" stroke="#696259" stroke-width="1"/>
+            <line x1="94" y1="132" x2="168" y2="132" stroke="#696259" stroke-width="1"/>
+            <line x1="94" y1="148" x2="176" y2="148" stroke="#696259" stroke-width="1"/>
+            <line x1="220" y1="96" x2="304" y2="96" stroke="#433E39" stroke-width="1.2"/>
+            <line x1="220" y1="114" x2="292" y2="114" stroke="#696259" stroke-width="1"/>
+            <circle cx="263" cy="158" r="22" fill="#1A5C61" fill-opacity="0.16" stroke="#1A5C61" stroke-width="1.2"/>
+            <text x="24" y="32" fill="#696259" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2">FIG. 06 — TEACHING</text>
+          </svg>`
+      };
+      return plates[type] || plates.writing;
+    }
+
+    let activeCategory = "All";
+    let activeView = "gallery";
+    let currentWorkId = null;
+    let lastFocusedEl = null;
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("is-shown");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("is-shown"), 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(successMsg);
+      }
+    }
+
+    function hydrateStatic() {
+      const p = PORTFOLIO_DATA.profile;
+      document.title = `${p.name} — ${p.roleLine.replace(/ · /g, ", ")}`;
+      document.getElementById("brand-link").textContent = p.name;
+      document.getElementById("hero-kicker").textContent = p.roleLine;
+      document.getElementById("hero-headline").textContent = p.headline;
+      document.getElementById("hero-lead").textContent = p.lead;
+      document.getElementById("hero-creds-line").textContent = p.credsLine;
+      document.getElementById("contact-email-link").textContent = p.email;
+      document.getElementById("contact-email-link").href = `mailto:${p.email}`;
+      document.getElementById("contact-phone-link").textContent = p.phone;
+      document.getElementById("contact-phone-link").href = p.phoneHref;
+      document.getElementById("contact-address").textContent = p.address;
+      document.getElementById("footer-copy").textContent = `© ${p.year} ${p.name}`;
+
+      document.getElementById("hero-snapshot").innerHTML = PORTFOLIO_DATA.snapshot.map(item => `
+        <div class="py-3 grid grid-cols-12 gap-3 items-baseline">
+          <dt class="col-span-4 font-mono-ed text-xs uppercase tracking-[0.08em] text-[#696259]">${escapeHtml(item.label)}</dt>
+          <dd class="col-span-8 text-[#1B1917] leading-[1.45] m-0">${escapeHtml(item.value)}</dd>
+        </div>
+      `).join("");
+
+      document.getElementById("about-paragraphs").innerHTML = PORTFOLIO_DATA.about.paragraphs
+        .map(t => `<p>${escapeHtml(t)}</p>`).join("");
+      document.getElementById("about-quote").textContent = `“${PORTFOLIO_DATA.about.quote}”`;
+
+      document.getElementById("languages-list").innerHTML = PORTFOLIO_DATA.languages.map(lang => `
+        <div class="py-3 flex flex-wrap items-baseline justify-between gap-2">
+          <dt class="font-serif-ed text-[1.08rem] text-[#1B1917]">${escapeHtml(lang.name)}</dt>
+          <dd class="text-sm text-[#433E39] m-0">${escapeHtml(lang.level)}</dd>
+        </div>
+      `).join("");
+
+      document.getElementById("skills-groups").innerHTML = PORTFOLIO_DATA.skillsGroups.map(group => `
+        <div>
+          <h4 class="font-mono-ed text-xs uppercase tracking-[0.12em] text-[#1A5C61] pb-2 border-b border-[#DBD2C4]">
+            ${escapeHtml(group.title)}
+          </h4>
+          <ul class="divide-y divide-[#DBD2C4] text-[0.95rem] text-[#1B1917] list-none p-0 m-0">
+            ${group.items.map(skill => `<li class="py-2.5">${escapeHtml(skill)}</li>`).join("")}
+          </ul>
+        </div>
+      `).join("");
+
+      document.getElementById("certifications-grid").innerHTML = PORTFOLIO_DATA.certifications.map(cert => `
+        <article class="p-6 sm:p-8 border-r border-b border-[#DBD2C4] bg-[#FAF7F2]">
+          <p class="font-mono-ed text-xs text-[#1A5C61] tracking-[0.08em] mb-3">${escapeHtml(cert.index)}</p>
+          <h3 class="font-serif-ed text-[1.35rem] leading-[1.25] font-normal text-[#1B1917] mb-2">
+            ${escapeHtml(cert.title)}
+          </h3>
+          <p class="text-sm leading-[1.6] text-[#433E39] m-0">
+            ${escapeHtml(cert.detail)}
+          </p>
+        </article>
+      `).join("");
+    }
+
+    function getFilteredWorks() {
+      if (activeCategory === "All") return PORTFOLIO_DATA.works;
+      return PORTFOLIO_DATA.works.filter(w => w.category === activeCategory);
+    }
+
+    function renderCategoryTabs() {
+      const categories = ["All", ...new Set(PORTFOLIO_DATA.works.map(w => w.category))];
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = categories.map(cat => {
+        const count = cat === "All"
+          ? PORTFOLIO_DATA.works.length
+          : PORTFOLIO_DATA.works.filter(w => w.category === cat).length;
+        const active = cat === activeCategory;
+        return `
+          <button
+            type="button"
+            role="tab"
+            id="tab-${cat.toLowerCase().replace(/[^a-z0-9]+/g, "-")}"
+            aria-selected="${active}"
+            class="filter-tab ${active ? "is-active" : ""}"
+            data-category="${escapeHtml(cat)}"
+          >
+            ${escapeHtml(cat)} <span class="font-mono-ed text-xs text-[#696259] ml-0.5">${count}</span>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll("[data-category]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.getAttribute("data-category");
+          renderCategoryTabs();
+          renderWorks();
+        });
+      });
+    }
+
+    function renderWorks() {
+      const works = getFilteredWorks();
+      const galleryEl = document.getElementById("work-gallery");
+      const indexEl = document.getElementById("work-index");
+
+      if (activeView === "gallery") {
+        galleryEl.classList.remove("hidden");
+        indexEl.classList.add("hidden");
+        galleryEl.innerHTML = works.map(w => `
+          <article class="flex flex-col">
+            <button type="button" class="work-card group" data-open-work="${escapeHtml(w.id)}" id="work-card-${escapeHtml(w.id)}">
+              <div class="work-plate aspect-[400/260] w-full mb-4">
+                ${renderPlateSVG(w.plateType)}
+              </div>
+              <div class="flex items-center justify-between gap-3 text-xs font-mono-ed text-[#696259] mb-2">
+                <span class="uppercase tracking-[0.08em]">${escapeHtml(w.category)}</span>
+                <span>${escapeHtml(w.status)}</span>
+              </div>
+              <h3 class="work-card-title font-serif-ed text-[1.35rem] leading-[1.24] tracking-[-0.015em] font-normal text-[#1B1917] mb-2.5">
+                ${escapeHtml(w.title)}
+              </h3>
+              <p class="excerpt-clamp text-sm leading-[1.62] text-[#433E39] mb-4">
+                ${escapeHtml(w.summary)}
+              </p>
+              <div class="mt-auto pt-2.5 flex items-center justify-between w-full border-t border-[#DBD2C4] text-xs">
+                <span class="text-[#696259]">${escapeHtml(w.context)}</span>
+                <span class="text-[#1B1917] font-medium">View details <span class="work-arrow" aria-hidden="true">&rarr;</span></span>
+              </div>
+            </button>
+          </article>
+        `).join("");
+      } else {
+        galleryEl.classList.add("hidden");
+        indexEl.classList.remove("hidden");
+        indexEl.innerHTML = works.map(w => `
+          <button type="button" class="work-row py-5 px-2 sm:px-3 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-4 items-baseline" data-open-work="${escapeHtml(w.id)}" id="work-row-${escapeHtml(w.id)}">
+            <span class="md:col-span-2 font-mono-ed text-xs text-[#696259]">${escapeHtml(w.status)}</span>
+            <span class="md:col-span-4 work-row-title font-serif-ed text-[1.22rem] leading-[1.25] text-[#1B1917]">${escapeHtml(w.title)}</span>
+            <span class="md:col-span-3 text-sm text-[#433E39]">${escapeHtml(w.context)}</span>
+            <span class="md:col-span-2 font-mono-ed text-xs uppercase tracking-[0.08em] text-[#696259]">${escapeHtml(w.category)}</span>
+            <span class="md:col-span-1 md:text-right text-sm text-[#1B1917]"><span class="work-arrow" aria-hidden="true">&rarr;</span></span>
+          </button>
+        `).join("");
+      }
+
+      document.querySelectorAll("[data-open-work]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          lastFocusedEl = btn;
+          openWorkModal(btn.getAttribute("data-open-work"));
+        });
+      });
+    }
+
+    document.getElementById("view-gallery-btn").addEventListener("click", () => {
+      activeView = "gallery";
+      document.getElementById("view-gallery-btn").classList.add("is-active");
+      document.getElementById("view-gallery-btn").setAttribute("aria-pressed", "true");
+      document.getElementById("view-index-btn").classList.remove("is-active");
+      document.getElementById("view-index-btn").setAttribute("aria-pressed", "false");
+      renderWorks();
+    });
+
+    document.getElementById("view-index-btn").addEventListener("click", () => {
+      activeView = "index";
+      document.getElementById("view-index-btn").classList.add("is-active");
+      document.getElementById("view-index-btn").setAttribute("aria-pressed", "true");
+      document.getElementById("view-gallery-btn").classList.remove("is-active");
+      document.getElementById("view-gallery-btn").setAttribute("aria-pressed", "false");
+      renderWorks();
+    });
+
+    function renderAccordionList(containerId, items, prefix) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = items.map((item, idx) => `
+        <div class="exp-item border-b border-[#DBD2C4] is-open" id="${prefix}-item-${idx}">
+          <button
+            type="button"
+            class="w-full text-left py-6 grid grid-cols-1 md:grid-cols-12 gap-2 md:gap-6 items-start bg-transparent border-0 cursor-pointer group"
+            aria-expanded="true"
+            aria-controls="${prefix}-panel-${idx}"
+            data-acc-toggle="${prefix}-${idx}"
+          >
+            <span class="md:col-span-3 font-mono-ed text-xs tracking-[0.04em] text-[#696259] pt-1">${escapeHtml(item.period)}</span>
+            <div class="md:col-span-8">
+              <div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5">
+                <h4 class="font-serif-ed text-[1.32rem] leading-[1.25] font-normal text-[#1B1917] group-hover:text-[#1A5C61] transition-colors m-0">${escapeHtml(item.role)}</h4>
+                <span class="text-sm text-[#696259]">&middot; ${escapeHtml(item.org)}</span>
+              </div>
+              <p class="mt-1.5 text-sm leading-[1.6] text-[#433E39] max-w-[60ch] m-0">${escapeHtml(item.summary)}</p>
+            </div>
+            <div class="hidden md:flex md:col-span-1 justify-end pt-1">
+              <span class="exp-plus font-mono-ed text-lg leading-none text-[#696259]" aria-hidden="true">+</span>
+            </div>
+          </button>
+          <div id="${prefix}-panel-${idx}" class="exp-content">
+            <div class="exp-content-inner">
+              <div class="pb-6 md:grid md:grid-cols-12 md:gap-6">
+                <div class="hidden md:block md:col-span-3"></div>
+                <ul class="md:col-span-8 space-y-2 text-sm leading-[1.64] text-[#433E39] list-disc pl-4 m-0">
+                  ${item.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join("")}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      container.querySelectorAll("[data-acc-toggle]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const [pfx, idx] = btn.getAttribute("data-acc-toggle").split("-");
+          const item = document.getElementById(`${pfx}-item-${idx}`);
+          const willOpen = !item.classList.contains("is-open");
+          item.classList.toggle("is-open", willOpen);
+          btn.setAttribute("aria-expanded", String(willOpen));
+        });
+      });
+    }
+
+    const modal = document.getElementById("work-modal");
+    const modalScroll = document.getElementById("work-modal-scroll");
+
+    function openWorkModal(id) {
+      const idx = PORTFOLIO_DATA.works.findIndex(w => w.id === id);
+      if (idx === -1) return;
+      currentWorkId = id;
+      const w = PORTFOLIO_DATA.works[idx];
+
+      document.getElementById("modal-breadcrumb").textContent = `${w.category} · ${w.context}`;
+      document.getElementById("modal-title").textContent = w.title;
+      document.getElementById("modal-standfirst").textContent = w.summary;
+
+      document.getElementById("modal-meta").innerHTML = `
+        <div><dt class="font-mono-ed uppercase tracking-[0.08em] text-[#696259] mb-1">Context</dt><dd class="text-[#1B1917] m-0">${escapeHtml(w.context)}</dd></div>
+        <div><dt class="font-mono-ed uppercase tracking-[0.08em] text-[#696259] mb-1">Status</dt><dd class="text-[#1B1917] m-0">${escapeHtml(w.status)}</dd></div>
+        <div><dt class="font-mono-ed uppercase tracking-[0.08em] text-[#696259] mb-1">Category</dt><dd class="text-[#1B1917] m-0">${escapeHtml(w.category)}</dd></div>
+        <div><dt class="font-mono-ed uppercase tracking-[0.08em] text-[#696259] mb-1">Focus</dt><dd class="text-[#1B1917] m-0">${escapeHtml(w.focus)}</dd></div>
+      `;
+
+      document.getElementById("modal-plate").innerHTML = renderPlateSVG(w.plateType);
+      document.getElementById("modal-body").innerHTML = w.body
+        .map((p, i) => `<p class="${i === 0 ? "drop-cap" : ""}">${escapeHtml(p)}</p>`).join("");
+
+      document.getElementById("modal-takeaways").innerHTML = w.takeaways
+        .map((t, i) => `
+          <li class="flex gap-3.5 items-baseline">
+            <span class="font-mono-ed text-xs text-[#1A5C61] shrink-0">0${i + 1}</span>
+            <span>${escapeHtml(t)}</span>
+          </li>
+        `).join("");
+
+      const reqSubject = encodeURIComponent(`Sample request: ${w.title}`);
+      document.getElementById("modal-request-link").href = `mailto:${PORTFOLIO_DATA.profile.email}?subject=${reqSubject}`;
+
+      const prevWork = PORTFOLIO_DATA.works[(idx - 1 + PORTFOLIO_DATA.works.length) % PORTFOLIO_DATA.works.length];
+      const nextWork = PORTFOLIO_DATA.works[(idx + 1) % PORTFOLIO_DATA.works.length];
+      const prevBtn = document.getElementById("modal-prev-btn");
+      const nextBtn = document.getElementById("modal-next-btn");
+      prevBtn.textContent = `← ${prevWork.title}`;
+      nextBtn.textContent = `${nextWork.title} →`;
+      prevBtn.onclick = () => { openWorkModal(prevWork.id); modalScroll.scrollTo({ top: 0, behavior: "smooth" }); };
+      nextBtn.onclick = () => { openWorkModal(nextWork.id); modalScroll.scrollTo({ top: 0, behavior: "smooth" }); };
+
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      modalScroll.scrollTop = 0;
+      document.getElementById("modal-close-btn").focus();
+    }
+
+    function closeWorkModal() {
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      currentWorkId = null;
+      if (lastFocusedEl && typeof lastFocusedEl.focus === "function") lastFocusedEl.focus();
+    }
+
+    document.getElementById("modal-close-btn").addEventListener("click", closeWorkModal);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeWorkModal(); });
+
+    document.addEventListener("keydown", (e) => {
+      if (!currentWorkId) return;
+      if (e.key === "Escape") {
+        closeWorkModal();
+      } else if (e.key === "ArrowLeft") {
+        const idx = PORTFOLIO_DATA.works.findIndex(w => w.id === currentWorkId);
+        openWorkModal(PORTFOLIO_DATA.works[(idx - 1 + PORTFOLIO_DATA.works.length) % PORTFOLIO_DATA.works.length].id);
+      } else if (e.key === "ArrowRight") {
+        const idx = PORTFOLIO_DATA.works.findIndex(w => w.id === currentWorkId);
+        openWorkModal(PORTFOLIO_DATA.works[(idx + 1) % PORTFOLIO_DATA.works.length].id);
+      }
+    });
+
+    document.getElementById("copy-email-btn").addEventListener("click", () => {
+      copyText(PORTFOLIO_DATA.profile.email, `Copied ${PORTFOLIO_DATA.profile.email}`);
+    });
+    document.getElementById("copy-phone-btn").addEventListener("click", () => {
+      copyText(PORTFOLIO_DATA.profile.phone, `Copied ${PORTFOLIO_DATA.profile.phone}`);
+    });
+    document.getElementById("copy-address-btn").addEventListener("click", () => {
+      copyText(PORTFOLIO_DATA.profile.address, "Copied address to clipboard");
+    });
+    document.getElementById("hero-print-cv").addEventListener("click", () => window.print());
+    document.getElementById("cv-print-btn").addEventListener("click", () => window.print());
+
+    const contactForm = document.getElementById("contact-form");
+    const formSuccess = document.getElementById("form-success");
+    const formFeedback = document.getElementById("form-feedback");
+
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("contact-name").value.trim();
+      const email = document.getElementById("contact-email").value.trim();
+      const topic = document.getElementById("contact-topic").value;
+      const message = document.getElementById("contact-message").value.trim();
+
+      if (!name || !email || !message) {
+        formFeedback.textContent = "Please fill out your name, email, and message.";
+        formFeedback.style.color = "#8A4335";
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formFeedback.textContent = "Please enter a valid email address.";
+        formFeedback.style.color = "#8A4335";
+        return;
+      }
+
+      const subject = encodeURIComponent(`${topic} — from ${name}`);
+      const body = encodeURIComponent(`Hi Shaniram,\n\n${message}\n\nBest regards,\n${name}\n(${email})`);
+      const mailto = `mailto:${PORTFOLIO_DATA.profile.email}?subject=${subject}&body=${body}`;
+      document.getElementById("form-mailto-link").href = mailto;
+      document.getElementById("form-success-summary").textContent =
+        `Your message from ${name} regarding “${topic}” is ready. Click below to open it in your email app addressed to ${PORTFOLIO_DATA.profile.email}.`;
+
+      contactForm.classList.add("hidden");
+      formSuccess.classList.remove("hidden");
+      showToast("Email draft ready");
+    });
+
+    document.getElementById("form-reset-btn").addEventListener("click", () => {
+      contactForm.reset();
+      formFeedback.textContent = `Opens your email app addressed to ${PORTFOLIO_DATA.profile.email}.`;
+      formFeedback.style.color = "";
+      formSuccess.classList.add("hidden");
+      contactForm.classList.remove("hidden");
+    });
+
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileMenuBtn.addEventListener("click", () => {
+      const expanded = mobileMenuBtn.getAttribute("aria-expanded") === "true";
+      mobileMenuBtn.setAttribute("aria-expanded", String(!expanded));
+      mobileMenu.classList.toggle("hidden", expanded);
+    });
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const header = document.getElementById("site-header");
+    const navLinks = document.querySelectorAll(".nav-link");
+    const sections = ["work", "about", "experience", "credentials", "contact"]
+      .map(id => document.getElementById(id))
+      .filter(Boolean);
+
+    function updateOnScroll() {
+      header.classList.toggle("is-scrolled", window.scrollY > 12);
+      const marker = window.scrollY + window.innerHeight * 0.32;
+      let activeId = "";
+      for (const sec of sections) {
+        if (sec.offsetTop <= marker) activeId = sec.id;
+      }
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
+        activeId = "contact";
+      }
+      navLinks.forEach(link => {
+        link.classList.toggle("is-active", activeId !== "" && link.getAttribute("href") === `#${activeId}`);
+      });
+    }
+    window.addEventListener("scroll", updateOnScroll, { passive: true });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05 });
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    hydrateStatic();
+    renderCategoryTabs();
+    renderWorks();
+    renderAccordionList("experience-list", PORTFOLIO_DATA.experience, "exp");
+    renderAccordionList("education-list", PORTFOLIO_DATA.education, "edu");
+    updateOnScroll();
+  </script>
+</body>
+</html>
